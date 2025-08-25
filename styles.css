@@ -1,0 +1,74 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: url("img2.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;  /* Stretches image to fill width & height */
+    background-position: center;
+}
+
+.title {
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+    /*background-color: rgba(144, 238, 144, 0.2); /* Semi-transparent light green */
+    border-radius: 10px;
+    padding: 20px; /* Optional: padding for better spacing */
+    color: #333; /* Dark text for better contrast */
+    font-family: Arial, sans-serif; /* Consistent font */
+    font-size: 1.2em; /* Slightly larger text for readability */
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1); /* Subtle text shadow for depth */
+    transition: background-color 0.3s ease; /* Smooth transition for hover effect */
+
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;           /* Allows wrapping to next row */
+    justify-content: center;   /* Center buttons horizontally */
+    gap: 12px;                 /* Space between buttons */
+    margin-top: 20px;
+    background: none;          /* Remove background from container */
+    padding: 0;
+}
+
+.buttons button {
+    background-color: #4CAF50;
+    border: none;
+    color: rgba(255, 255, 255, 0.85);
+    padding: 24px 48px;        /* Increased size */
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 22px;           /* Larger font */
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 12px;       /* More rounded corners */
+    transition: background-color 0.3s ease;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08); /* Subtle shadow */
+}
+.team-score{
+    background-color: #f2f2f2e7; /* Light gray background */
+    border: 1px solid #ccc; /* Gray border */
+    padding: 10px;
+    border-radius: 25px; /* Rounded corners */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* Subtle shadow for depth */
+    margin-top: 20px; /* Space above the score display */
+}
+.players {
+    background-color: rgba(47, 255, 109, 0.834); /* Pink background */
+    border: 1px solid #ccc; /* Gray border */
+    padding: 10px;
+    border-radius: 25px; /* Rounded corners */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* Subtle shadow for depth */
+    margin-top: 20px; /* Space above the player list */
+}
